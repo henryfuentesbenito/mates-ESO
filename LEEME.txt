@@ -1,0 +1,4 @@
+Aula IA Carol V13
+Abre index.html en Chrome o Edge.
+Temas: Potencias y raíces cuadradas; Ecuaciones de primer y segundo grado (2.º ESO, con ampliación).
+Sin servidor ni IA conectada.
